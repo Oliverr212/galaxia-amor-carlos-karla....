@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080018" />
+  <title>Nuestra Galaxia | Carlos ❤️ Karla</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <canvas id="galaxy"></canvas>
+  <div class="nebula"></div>
+
+  <section id="welcome" class="overlay visible">
+    <div class="glass welcome-card">
+      <p class="eyebrow">Una historia escrita entre las estrellas</p>
+      <h1>Carlos <span>❤</span> Karla</h1>
+      <p>Desde el 2 de mayo de 2025</p>
+      <button id="enterBtn">Entrar a nuestra galaxia</button>
+      <small>La música comienza después de tocar el botón.</small>
+    </div>
+  </section>
+
+  <header class="topbar">
+    <div>
+      <strong>Carlos ❤ Karla</strong>
+      <small>Nuestra galaxia infinita</small>
+    </div>
+    <button id="musicBtn" class="icon-btn" aria-label="Activar o pausar música">♫</button>
+  </header>
+
+  <main id="content" class="hidden-ui">
+    <section class="hero-copy">
+      <p class="eyebrow">Juntos desde el 2 de mayo de 2025</p>
+      <h2>Mi lugar favorito<br>siempre será contigo.</h2>
+      <p class="dedication">Karla, desde que llegaste, cada estrella tiene un motivo para brillar.</p>
+    </section>
+
+    <section class="counter glass" aria-label="Contador de tiempo juntos">
+      <h3>Nuestro tiempo juntos</h3>
+      <div id="counterGrid" class="counter-grid"></div>
+    </section>
+
+    <section class="memory-panel glass">
+      <span class="planet-label">Explora los planetas</span>
+      <h3 id="memoryTitle">Nuestro universo</h3>
+      <p id="memoryText">Haz clic en los planetas de colores para descubrir mensajes especiales.</p>
+    </section>
+
+    <button id="letterBtn" class="letter-btn">Abrir carta de amor 💌</button>
+  </main>
+
+  <dialog id="letterDialog">
+    <button id="closeLetter" class="close">×</button>
+    <p class="eyebrow">Para Karla</p>
+    <h2>Mi amor infinito</h2>
+    <p>Desde el 2 de mayo de 2025 comenzó la aventura más hermosa de mi vida. Contigo aprendí que el amor no solamente se dice: se cuida, se demuestra y se elige todos los días.</p>
+    <p>Me encanta tu sonrisa, tu voz, tu forma de mirar la vida y la paz que encuentro cuando estoy a tu lado. Aun en los días difíciles, mi corazón sigue sabiendo que eres tú.</p>
+    <p>Quiero seguir construyendo recuerdos, cumplir sueños y recorrer contigo cada rincón de esta galaxia llamada vida.</p>
+    <p class="signature">Te amo infinitamente.<br><strong>— Carlos</strong></p>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/music/nuestra-cancion.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
